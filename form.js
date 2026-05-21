@@ -49,9 +49,7 @@
 
 
 // practice form handling in node js
-
 // static file handling and form submission in node js
-
 // const http = require("http");
 // const fs = require("fs");
 // const querystring = require("querystring");
@@ -69,6 +67,7 @@
 //       if (req.url == "/") {
 //         resp.writeHead(200, { "Content-Type": "text/html" });
 //         resp.write(data);
+//         resp.end();
 //       } else if (req.url == "/submit") {
 //         let dataBody = [];
 //         req.on("data", (chunk) => {
